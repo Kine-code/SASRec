@@ -1,4 +1,4 @@
-# SASRec: Self-Attentive Sequential Recommendation
+<!--# SASRec: Self-Attentive Sequential Recommendation
 
 This is our TensorFlow implementation for the paper:
 
@@ -8,7 +8,7 @@ Please cite our paper if you use the code or datasets.
 
 The code is tested under a Linux desktop (w/ GTX 1080 Ti GPU) with TensorFlow 1.12 and Python 2.
 
-Refer to *[here](https://github.com/pmixer/SASRec.pytorch)* for PyTorch implementation (thanks to pmixer).
+Refer to *[here](https://github.com/pmixer/SASRec.pytorch)* for PyTorch implementation (thanks to pmixer).-->
 
 ## Datasets
 
